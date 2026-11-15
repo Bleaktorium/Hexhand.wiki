@@ -1,10 +1,11 @@
 # Hexhand
 
-Welcome to the Hexhand wiki! Hexhand is a folk-pagan card game mod for Minecraft (Forge 1.20.1): collect cards from mobs, chests and traders, build decks, and duel friends and wandering NPCs at the table.
+Welcome to the Hexhand wiki! Hexhand is a card game mod for Minecraft. Collect cards throughout your adventures in Minecraft, and duel friends and wandering NPCs.
 
 > ✏️ *To write:* one or two lines on what the mod is, plus a screenshot of a match.
 
 ## Download
+[CurseForge Forge-1.20.1](https://www.curseforge.com/minecraft/mc-mods/hexhand) (Requires GeckoLib)
 > ✏️ *To write:* CurseForge link, Minecraft and Forge versions, required mods (GeckoLib).
 
 ## Start here
