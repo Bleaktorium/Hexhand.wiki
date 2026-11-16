@@ -6,10 +6,6 @@ The Hex-Handy is a card vending machine. It sells card packs, leaders and unlock
 
 Inside the **[[Empty Keg]]** tavern in villages. It can't be crafted or broken in survival, so the tavern is the only place to find one. In creative mode it's in the Hexhand tab.
 
-## Using it
-
-Right-click the machine to open the shop. Pick something and pay. Your packs drop into the drawer: right-click the machine again to collect them.
-
 ## Shop tabs
 
 ### Packs
