@@ -37,7 +37,7 @@ Pick your sticker wheel, your card look for each faction, and your game board.
 
 ## Faction pages
 
-The ribbons along the top have one tab per faction, with Neutral last. Each faction's first page explains its passive. Then its cards are listed: leaders, heroes, units, then specials and weather. The title shows how many of the faction's cards you own.
+The tabs along the top have one tab per faction, with Neutral last. Each faction's first page explains its passive. Then its cards are listed: leaders, heroes, units, then specials and weather.
 
 Hover over a card to see its tooltip. Hold **Shift** for more detail.
 
@@ -62,16 +62,8 @@ You can export a deck as a **code** (it starts with `HEX1:`) and paste it anywhe
 
 ## Rules
 
-The Rules ribbon explains the game with small animated examples. **Play the tutorial** starts a guided match.
+The Rules tab explains the game. **Play the tutorial** starts a tutorial...
 
 ## Settings
 
-Your own settings, sorted into Sound, Social and Interface. See [[Config and Settings]].
-
-## Credits
-
-Who made Hexhand.
-
-## Book size
-
-The **+ / -** ribbon at the bottom left switches between the big and the small book.
+Settings. Many of them came from play testing with my friend, so I do recommend checking them out. See [[Config and Settings]].
