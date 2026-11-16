@@ -22,7 +22,7 @@ During a match, press **Esc** to look around, and right-click the table to come 
 
 ## Spectating
 
-Right-click a table where a match is running (without sitting down) to watch it. You can see the board but not the players' hands. Press Esc or Leave to stop watching. Players can turn spectators off in their settings.
+Right-click a table where a match is running to watch it. You can see the board but not the players' hands. Press Esc or Leave to stop watching. Players can turn spectators off in their settings.
 
 ## Config
 
