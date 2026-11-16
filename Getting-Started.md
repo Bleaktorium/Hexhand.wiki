@@ -6,6 +6,8 @@ This page takes you from nothing to your first match.
 
 The **[[Card Catalogue]]** is the book that holds every card you collect. Craft one from a **book**, **leather** and an **ink sac** (shapeless). Cards you pick up go into it, and you build your decks inside it.
 
+Open the catalogue and shift-left-click cards from your inventory to add them to into the catalogue.
+
 ## 2. Collect your first cards
 
 Cards come from all over the world:
@@ -18,7 +20,7 @@ See **[[Getting Cards]]** for the full list.
 
 ## 3. Build a deck
 
-Open the catalogue and go to the **Decks** ribbon. A deck needs:
+Open the catalogue and go to the **Decks** tab. A deck needs:
 - **1 leader**
 - **at least 22 units**
 - **at most 10 special cards** (horns, decoys, weather and so on)
@@ -27,7 +29,7 @@ Open the catalogue and go to the **Decks** ribbon. A deck needs:
 
 ## 4. Play your first match
 
-The quickest way to learn is the **tutorial**. Open the catalogue's **Rules** ribbon and press **Play the tutorial**. Win it and you get a Wanderer's Card Pack.
+The quickest way to learn is the **tutorial**. Open the catalogue's **Rules** tab and press **Play the tutorial**. First time you complete it you get a Wanderer's Card Pack.
 
 After that you can:
 - press **Play** on the catalogue's Home page for a **[[Quick Match]]**
