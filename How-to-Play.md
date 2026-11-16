@@ -4,9 +4,9 @@ Hexhand is a card duel for two players. This page covers the rules. You can also
 
 ## Winning a match
 
-A match is the **best of three rounds**. Each player starts with **two hearts**. Losing a round costs you a gem, and when both are gone you lose the match.
+A match is the **best of three rounds**. Each player starts with **two hearts**. Losing a round costs you a heart, and when both are gone you lose the match.
 
-Whoever has the higher **total strength** on their side of the board wins the round. If a round ends in a tie, both players lose a gem (unless the Nether is playing, see [[The Nether Empire]]).
+Whoever has the higher **total strength** on their side of the board wins the round. If a round ends in a tie, both players lose a heart (unless the Nether is playing, see [[The Nether Empire]]).
 
 ## Your hand
 
@@ -73,7 +73,7 @@ Weather hits **both** players' rows. Every non-hero unit in that row drops to **
 | Avenger | When removed from the board, a new card takes its place. |
 | Berserker | Turns into its fiercer form when Mardroeme reaches its row. |
 | Mardroeme | Every berserker in its row transforms. |
-| Igni | When played, burns the enemy's strongest melee unit(s) if their melee row is 10 or more. |
+| Igni | When played, burns the enemy's strongest melee unit(s) if their melee row is 10 or more. Hold on, i think this is incorrect or its bugged in-game. It's meant to burn a melee unit who's strength is 10 or more, not the row's total. There is another leader ability that counts row's total, I might have mixed it up.|
 | Moonmend | A medic that brings back two units instead of one. |
 | Rat | When played, steals a random card from the enemy's hand. |
 | Sandpiper | A spy you can put in any row, and every other unit in that row gets -1. |
@@ -81,5 +81,5 @@ Weather hits **both** players' rows. Every non-hero unit in that row drops to **
 ## Tips
 
 - Winning the first round isn't everything. If you're far ahead, pass and make your opponent spend cards to catch up.
-- Keep a spy or a horn for the last round.
+- Keep a horn for the last round.
 - Watch which rows your opponent fills before you play weather.
