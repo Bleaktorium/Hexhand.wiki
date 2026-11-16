@@ -1,7 +1,5 @@
 # Card Catalogue
 
-> ✏️ *To write:* what it is and how to craft it (recipe picture).
-
 ## Recipe
 ## Home
 ### Play
