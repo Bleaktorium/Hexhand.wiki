@@ -33,4 +33,4 @@ In creative mode everything is free.
 
 ## Config
 
-Server owners can change what the Hex-Handy takes as payment with `hexHandyCurrency` in `serverconfig/hexhand-server.toml` (for example `"minecraft:diamond"`). The default is `"minecraft:emerald"`.
+Server owners can change what the Hex-Handy takes as payment with `hexHandyCurrency` (for example `"minecraft:diamond"`). The default is `"minecraft:emerald"`.
