@@ -1,10 +1,13 @@
 # Ways to Play
 
-> ✏️ *To write:* a quick overview of every way to start a match, with a link to each.
+You need a [[Card Catalogue]] with at least one finished deck for most of these (the tutorial and Hag's Gamble bring their own cards).
 
-| Mode | Against | Needs |
+| Mode | Against | How to start |
 |---|---|---|
-| [[Duel]] | another player | a [[Hexhand Table]] |
-| [[NPC Opponents]] | Geralf, Jenny, Sara, Jasper | finding them |
-| [[Quick Match]] | a random opponent | the catalogue |
-| [[Hag's Gamble|Hags-Gamble]] | puzzles | the catalogue |
+| Tutorial | a scripted opponent | Catalogue > Rules > Play the tutorial |
+| [[Duel]] | another player | sit at a [[Hexhand Table]] |
+| [[NPC Opponents]] | Geralf, Jenny Fir, Sara and Jasper | right-click them |
+| [[Quick Match]] | a random opponent at full strength | Catalogue > Home > Play |
+| [[Hag's Gamble|Hags-Gamble]] | card puzzles | Catalogue > Home > Hag's Gamble |
+
+Wins in duels, quick matches and NPC matches on Death March count towards your reward tracks (see [[Rewards and Customising]]).

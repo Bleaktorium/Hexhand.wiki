@@ -1,20 +1,27 @@
 # Hexhand
 
-Welcome to the Hexhand wiki! Hexhand is a card game mod for Minecraft. Collect cards throughout your adventures in Minecraft, and duel friends and wandering NPCs.
+**Hexhand** is a card game mod for Minecraft. Collect cards from mobs, chests and villagers, build a deck in your Card Catalogue, and sit down at a Hexhand Table to duel your friends, or the strange folk who wander the villages looking for a game.
 
-The game is inspired by Gwent from the Witcher games. Mostly it's just a straight up conversion with a few additions.
-
-_Hexhand is a fan project and isn't affiliated with CD PROJEKT RED or Mojang._
-
+It's a game of nerve and timing. Two players, three rounds, and one hand of cards that has to last the whole match. Every card is drawn in a folk-pagan pixel style and themed on the Minecraft world: villagers and golems, piglins and ghasts, drowned and illagers, and the creatures of the deep woods.
 
 ## Download
-[CurseForge Forge-1.20.1](https://www.curseforge.com/minecraft/mc-mods/hexhand) (Requires GeckoLib)
 
-## Start here
-- [[Getting Started]]
-- [[How to Play]]
-- [[Factions]]
-- [[Ways to Play]]
+- **CurseForge:** *(link)*
+- **Minecraft:** 1.20.1
+- **Loader:** Forge
+- **Needs:** GeckoLib
+
+Hexhand works in single player and on servers.
+
+## Where to start
+
+- New to Hexhand? Read **[[Getting Started]]**.
+- Want the rules? See **[[How to Play]]**.
+- Looking for a card? Try **[[Getting Cards]]** or the **[[Factions]]** pages.
+- Want a match? See **[[Ways to Play]]**.
 
 ## Links
-_Will add soon._
+
+- Discord: *(link)*
+- Bug reports and ideas: *(link)*
+- What's new: open the Changelog button on the catalogue's Home page.
