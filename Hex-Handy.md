@@ -7,4 +7,3 @@
 ### Rewards
 ## Prices
 ## Config
-> ✏️ *To write:* `hexHandyCurrency` in `hexhand-server.toml` (emeralds by default).
