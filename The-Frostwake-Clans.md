@@ -48,7 +48,7 @@ Most cards drop from their mob or turn up in a structure that fits them (see the
 
 ## Starter deck
 
-The **Frostwake Starter**, the deck inside the Frostwake Clans starter catalogue. To use it, copy the code, open the catalogue's **Decks** ribbon and paste it into the import box. You'll still need to collect the cards.
+The **Frostwake Starter**, the deck inside the Frostwake Clans starter catalogue. To use it, copy the code, open the catalogue's **Decks** tab and paste it into the import box. You'll still need to collect the cards.
 
 ```
 HEX1:eNptkTF2xCAMRPucIrW7JF0OsBfIAXiyEYZnGTmSeN7N6UOzXjmbDv6MYBguwmo7LPj6ZSCG8pLxmqHGz3RXDhKF94oxTLAZlDq8HQpSRAn63Up0dJE-7W0z8f7kUhO4DR9Pt4woirKgOO9dU270H86lJxkRpE89TtxaSiipaHZw4uh2CrSyj2pNjNDH_BMbrkxspxRMWz7VMjeQWMCjBWkLo-A-vB-sQrNCTUNmqadmWNbAKVjG0L_jB2tQBB9CVu69W187mopgmDLI7B8wUe8l6FJQO_0FywK5Jw
