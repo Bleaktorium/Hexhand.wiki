@@ -2,7 +2,7 @@
 
 **Hexhand** is a card game mod for Minecraft. Collect cards from mobs, chests and villagers, build a deck in your Card Catalogue, and sit down at a Hexhand Table to duel your friends, or the strange folk who wander the villages looking for a game.
 
-It's a game of nerve and timing. Two players, three rounds, and one hand of cards that has to last the whole match. Every card is drawn in a folk-pagan pixel style and themed on the Minecraft world: villagers and golems, piglins and ghasts, drowned and illagers, and the creatures of the deep woods.
+It's a game of nerve and timing. Two players, three rounds, and one hand of cards that has to last the whole match. Every card is themed on the Minecraft world: villagers and golems, piglins and ghasts, drowned and illagers, and the creatures of the deep woods.
 
 ## Download
 
