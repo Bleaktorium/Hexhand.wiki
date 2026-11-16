@@ -28,5 +28,3 @@ Right-click a table where a match is running to watch it. You can see the board 
 
 - `turnSeconds` (default 150): how long each turn lasts before the player passes automatically. 0 turns the timer off.
 - `seatRange` (default 8): how far, in blocks, a player can walk from the table before losing their seat.
-
-Both are in `hexhand-common.toml`.
