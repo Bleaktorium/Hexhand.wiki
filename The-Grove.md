@@ -44,7 +44,7 @@ Most cards drop from their mob or turn up in a structure that fits them (see the
 
 ## Starter deck
 
-The **Grove Starter**, the deck inside the Grove starter catalogue. To use it, copy the code, open the catalogue's **Decks** ribbon and paste it into the import box. You'll still need to collect the cards.
+The **Grove Starter**, the deck inside the Grove starter catalogue. To use it, copy the code, open the catalogue's **Decks** tab and paste it into the import box. You'll still need to collect the cards.
 
 ```
 HEX1:eNplkUtSxDAMRPecgvXsgB0XmANwAJUStz8VJRpkZ36nxymqZhTY2U-2utU6mp7x-tXYGuwl45p5CZ9po48bJMBIeTq8PdistTbTWtrN0Yb5hNooqWB2XEeINqqNZYK5wkU1VLqoxMPHA-ZyBg2AQ7LaVJZEowGn3uFZGXgeVOnUz-waJ-EAMh5H1cXxQVYMEKHMhn_vg904-HlsjVFAWZOjtci5BxL16mA0Tf3_WsIuJa3ZVGeafn0_S2wzhyKiZCrSS-9Pj9Zn2lQREvbSLYMu_QDbx1jamOl7BfysSbl167a43l1WbVvEEhyNxUBjjyRhl1W539n8QPGPm3WzUpua3_Yo4K4xFdROfwDqquAg
