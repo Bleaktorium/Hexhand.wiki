@@ -1,6 +1,6 @@
 # Hex-Handy
 
-The Hex-Handy is an arcade-style card vending machine, with its own little shop tune. It sells card packs, leaders and rewards.
+The Hex-Handy is a card vending machine. It sells card packs, leaders and unlocked rewards (should you need replacement).
 
 ## Where to find it
 
