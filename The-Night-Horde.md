@@ -53,7 +53,7 @@ Most cards drop from their mob or turn up in a structure that fits them (see the
 
 ## Starter deck
 
-The **Night Horde Starter**, the deck inside the Night Horde starter catalogue. To use it, copy the code, open the catalogue's **Decks** ribbon and paste it into the import box. You'll still need to collect the cards.
+The **Night Horde Starter**, the deck inside the Night Horde starter catalogue. To use it, copy the code, open the catalogue's **Decks** tab and paste it into the import box. You'll still need to collect the cards.
 
 ```
 HEX1:eNp1kjFuBCEMRfucYuvtonQ5Qao0OYBlGAdYGECG2c3M6ePRriYmUQqQeODP55v34Hw_vRWe6PTRkTvxk6cvj3l69Ts9VnWZawwZZLjz84E_MSUSmnchxW8oxVkBUzLZ_TArWGXuZYbWMcVhp0VK1Es-vxxoK7MJpIDFK0GrYZLKH_oPgEuxkVZ1hV9aVMu7PFxDSugGLwbNCo_b_zoEIzuj9864wowc24w6A-uRHU1gmaiOJWVJcAutKiZhiYzzpfUhRwdHOAon3Oi3wuNJhpeunV_QRiiQJHtiLeIKdpC2a4Y8F94blCfd9sAE9-cMJsK2SeP1waJ_i02EIhYDNaHfUX7o7w
