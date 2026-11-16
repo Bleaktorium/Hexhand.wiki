@@ -45,7 +45,7 @@ Most cards drop from their mob or turn up in a structure that fits them (see the
 
 ## Starter deck
 
-The **Village Starter**, the deck inside the Village starter catalogue. To use it, copy the code, open the catalogue's **Decks** ribbon and paste it into the import box. You'll still need to collect the cards.
+The **Village Starter**, the deck inside the Village starter catalogue. To use it, copy the code, open the catalogue's **Decks** tab and paste it into the import box. You'll still need to collect the cards.
 
 ```
 HEX1:eNpdkc1OxDAMhO88Bee9ATdeA4mr5U3d1CKJi-OyP0-Py0q7Dpc0nVHimS-fXApmev4wVCN9Wui8YJvef276_3-oeBE9vNx1VmmQpVCFE-pELXgJV0NuIDPYQu5bWoJdsftEmAu5TvHSky-k3DKY4jRYyWNKVlzHE0cqBfLmCQ5vd3FGrfsGKhc2xmAlld6PcgLFlv2mh3PrktBw3YodXmNcr9qZnAKdV9JopuJ5E1SaOIVYE_eVWveWtqmSBcuawV4mSIWPisoYGVJL_rWhrNcSHRQTKb2yRbw35DvIkS07bfjeaHiqLGiwiLbQ6W8MdPN9UGdWAs-kmSL_wtfrTv8hzZKHNNsepZtojc9ZCH3GF1N39Rd7ifD8
