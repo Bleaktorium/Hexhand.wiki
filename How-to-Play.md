@@ -1,10 +1,10 @@
 # How to Play
 
-Hexhand is a card duel for two players. This page covers the rules. The **Rules** ribbon in the catalogue explains the same things with little animations, and the tutorial lets you try them out.
+Hexhand is a card duel for two players. This page covers the rules. You can also check out the **Rules** tab in the catalogue and play the tutorial for a quick overview of the game.
 
 ## Winning a match
 
-A match is the **best of three rounds**. Each player starts with **two gems**. Losing a round costs you a gem, and when both are gone you lose the match.
+A match is the **best of three rounds**. Each player starts with **two hearts**. Losing a round costs you a gem, and when both are gone you lose the match.
 
 Whoever has the higher **total strength** on their side of the board wins the round. If a round ends in a tie, both players lose a gem (unless the Nether is playing, see [[The Nether Empire]]).
 
