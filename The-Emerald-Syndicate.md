@@ -45,7 +45,7 @@ Most cards drop from their mob or turn up in a structure that fits them (see the
 
 ## Starter deck
 
-The **Syndicate Starter**, the deck inside the Emerald Syndicate starter catalogue. To use it, copy the code, open the catalogue's **Decks** ribbon and paste it into the import box. You'll still need to collect the cards.
+The **Syndicate Starter**, the deck inside the Emerald Syndicate starter catalogue. To use it, copy the code, open the catalogue's **Decks** tab and paste it into the import box. You'll still need to collect the cards.
 
 ```
 HEX1:eNplkkFywyAMRfc9RdfZtd31GjmARgYZaAC5QsRJTl95OmlwOuOF_D9CTxLHa_XJodLrUVGU5CXSJWL1n-3u_ClnymdSKCTO_vXw9udoJAgpe_JQsJ2enJklkDwfF4vAcR30yLxdMVmc9PDxON9rpQyt9BCy3fRwtmqW4bouXRoNzv1wA4eCZxzrYM50hVQNrOwbEeZZeQHZKo7IniY1Wkt0yqMRk2wAwq1NvB7eHwAqXMPEFwgdxQ8pLaLnFbA1-9IIRjZbzB6-aKWc_81spupo0BZOjfecE7rTb3uYXaSS2vOe6LJkll3SmtRF-O5EI0xgVIgsdWgKpbBAU4sHdbYZgL0JW_OIktPttu985rCj6dXbhmygZZBdJrQap0TN1B8P3_mO
