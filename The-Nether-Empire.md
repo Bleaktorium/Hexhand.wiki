@@ -45,7 +45,7 @@ Most cards drop from their mob or turn up in a structure that fits them (see the
 
 ## Starter deck
 
-The **Nether Starter**, the deck inside the Nether Empire starter catalogue. To use it, copy the code, open the catalogue's **Decks** ribbon and paste it into the import box. You'll still need to collect the cards.
+The **Nether Starter**, the deck inside the Nether Empire starter catalogue. To use it, copy the code, open the catalogue's **Decks** tab and paste it into the import box. You'll still need to collect the cards.
 
 ```
 HEX1:eNptUklSxDAMvPMKznMDbjyCCw9QaTyKrRovQXYg5PUoCymZ4ha3tl7yRi2QPL43lEbyEGgOmG-veYPP58g-cgZKI0mRy9NZ-OK1D2KRm0GvMjUCV1LSF9l-H7A2SNiEUVywMxEX0orUgNHgv6fzZ_k2MK2LdT1wHjg2wdbxqnpAG5TDJNwxOPaNegXzfHk5C6FshW3OwEd_IIyKP594Qp8QKpMnJ1MN9I8t9U6RWsmwau2md7XqOUdda4Xtzgu6u5qRfclk3bhuMXH2sPOykssUQQ93ri6HKOQ-B70BNI-a21_eLsDHRGQ3-4INQpFsBKCkogKbfht0YNHcA4qnLlpeFuz-kKH4js20xlk1w2RgFwlXE5mqoj9jKP1k
