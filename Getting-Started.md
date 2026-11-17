@@ -1,12 +1,13 @@
 # Getting Started
 
-This page takes you from nothing to your first match.
+It doesn't take long to begin playing your first match.
 
 ## 1. Make a Card Catalogue
 
-The **[[Card Catalogue]]** is the book that holds every card you collect. Craft one from a **book**, **leather** and an **ink sac** (shapeless). Cards you pick up go into it, and you build your decks inside it.
+The **[[Card Catalogue]]** is the book that holds every card you collect, challenges and reward tracks. It's the Hexhand hub. Craft one from a **book**, **leather** and an **ink sac** (shapeless). Cards you pick up go into it, and you build your decks inside it.
 
 Open the catalogue and shift-left-click cards from your inventory to add them to into the catalogue.
+Right-click cards in catalogue to put them into your inventory.
 
 ## 2. Collect your first cards
 
