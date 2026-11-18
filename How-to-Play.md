@@ -1,6 +1,6 @@
 # How to Play
 
-Hexhand is a card duel for two players. This page covers the rules. You can also check out the **Rules** tab in the catalogue and play the tutorial for a quick overview of the game.
+Hexhand is a card duel for two players. This page covers the rules. You can also check out the **Rules** tab in the catalogue and play the tutorial for a quick overview of the game or Play the tutorial, also in Rules tab.
 
 ## Winning a match
 
